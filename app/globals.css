@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0f0118;
+  --foreground: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.5); }
+}
+
+@keyframes dickSlideIn {
+  from { transform: translateX(-50%) translateY(115%); }
+  to   { transform: translateX(-50%) translateY(0); }
+}
+
+@keyframes dickWiggle {
+  0%,100% { transform: translateX(-50%) rotate(0deg) scale(1); }
+  12%     { transform: translateX(-50%) rotate(-12deg) scale(1.06); }
+  25%     { transform: translateX(-50%) rotate(12deg) scale(1.06); }
+  37%     { transform: translateX(-50%) rotate(-9deg) scale(1.04); }
+  50%     { transform: translateX(-50%) rotate(9deg) scale(1.04); }
+  62%     { transform: translateX(-50%) rotate(-6deg) scale(1.02); }
+  75%     { transform: translateX(-50%) rotate(6deg) scale(1.02); }
+  87%     { transform: translateX(-50%) rotate(-2deg) scale(1); }
+}
+
+@keyframes dickShoot {
+  0%   { transform: translateX(-50%) scale(1) rotate(0deg); }
+  15%  { transform: translateX(-50%) scale(1.5) rotate(-28deg); }
+  30%  { transform: translateX(-50%) scale(1.9) rotate(28deg); }
+  50%  { transform: translateX(-50%) scale(1.6) rotate(-18deg); }
+  70%  { transform: translateX(-50%) scale(1.2) rotate(10deg); }
+  100% { transform: translateX(-50%) scale(1) rotate(0deg); }
+}
+
+@keyframes screenShake {
+  0%,100% { transform: translate(0,0); }
+  10%     { transform: translate(-8px,6px); }
+  20%     { transform: translate(8px,-6px); }
+  30%     { transform: translate(-7px,-7px); }
+  40%     { transform: translate(7px,7px); }
+  50%     { transform: translate(-5px,3px); }
+  60%     { transform: translate(5px,-3px); }
+  70%     { transform: translate(-3px,-3px); }
+  80%     { transform: translate(3px,3px); }
+  90%     { transform: translate(-1px,1px); }
+}
+
+@keyframes messagePop {
+  0%   { transform: scale(0.4); opacity: 0; }
+  60%  { transform: scale(1.08); opacity: 1; }
+  80%  { transform: scale(0.96); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes lovePulse {
+  0%,100% { transform: scale(1); }
+  50%     { transform: scale(1.05); }
+}
+
+@keyframes floatHeart {
+  0%,100% { transform: translateY(0) rotate(-5deg); opacity: 0.7; }
+  50%     { transform: translateY(-14px) rotate(5deg); opacity: 1; }
+}
